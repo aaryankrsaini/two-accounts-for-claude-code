@@ -1,0 +1,9 @@
+test/**
+docs/**
+scripts/**
+lib/**
+!lib/accounts.js
+*.vsix
+.gitignore
+.git/**
+README.md

@@ -1,0 +1,77 @@
+{
+  "name": "two-accounts-for-claude-code",
+  "displayName": "Two Accounts for Claude Code",
+  "description": "Unofficial. Use two Claude Code accounts at the same time in one window.",
+  "version": "0.5.2",
+  "icon": "media/icon.png",
+  "publisher": "local",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaryankrsaini/two-accounts-for-claude-code.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aaryankrsaini/two-accounts-for-claude-code/issues"
+  },
+  "homepage": "https://github.com/aaryankrsaini/two-accounts-for-claude-code#readme",
+  "engines": {
+    "vscode": "^1.94.0"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "extensionDependencies": [
+    "anthropic.claude-code"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "claudeTwoAccounts.openOne",
+        "category": "Two Accounts",
+        "title": "Open Account 1"
+      },
+      {
+        "command": "claudeTwoAccounts.openTwo",
+        "category": "Two Accounts",
+        "title": "Open Account 2"
+      },
+      {
+        "command": "claudeTwoAccounts.newTwo",
+        "category": "Two Accounts",
+        "title": "New Account 2 Chat"
+      },
+      {
+        "command": "claudeTwoAccounts.openTwoTerminal",
+        "category": "Two Accounts",
+        "title": "Open Account 2 in Terminal"
+      },
+      {
+        "command": "claudeTwoAccounts.resumeTwoTerminal",
+        "category": "Two Accounts",
+        "title": "Resume Account 2 Chat in Terminal"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/accounts.test.js test/account-lock.test.js test/panel-copy.test.js test/colors.test.js test/vsix.test.js",
+    "build-panel": "node scripts/build-panel.js",
+    "package-store": "npx --yes @vscode/vsce package --no-dependencies --readme-path docs/store-readme.md -o two-accounts-for-claude-code.vsix",
+    "package-share": "node scripts/package-share.js"
+  },
+  "keywords": [
+    "claude code",
+    "accounts",
+    "multi account",
+    "terminal"
+  ],
+  "pricing": "Free",
+  "galleryBanner": {
+    "color": "#16181D",
+    "theme": "dark"
+  }
+}

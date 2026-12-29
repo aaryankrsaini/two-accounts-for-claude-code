@@ -1,0 +1,4 @@
+node_modules/
+*.vsix
+*.compiled
+docs/private-panel.md
